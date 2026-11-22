@@ -4,10 +4,10 @@ The full surface of `InitPHP\Cookies\Cookie` and
 `InitPHP\Cookies\CookieInterface`. Behavioral deep-dives are linked into the
 [Core Usage](Basic-Usage) section.
 
-> Signatures below show the **PHP 8** form for readability (union types in the
-> signature, e.g. `string|int|float|bool`). In PHP 7.4 those union types live
-> in the PHPDoc rather than the signature — the library itself runs on PHP 7.4
-> without modification.
+> Signatures below show the intended types for readability (`mixed`, and the
+> union `string|int|float|bool` for values). In the source, `get()`, `pull()`,
+> `set()`, `push()` and their interface declarations carry those types in
+> PHPDoc rather than in the native signature.
 
 `Cookie` is `final`. Depend on `CookieInterface` and compose, rather than
 subclass — see [why is `Cookie` final?](FAQ#why-is-cookie-final).

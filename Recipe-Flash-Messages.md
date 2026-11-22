@@ -110,9 +110,6 @@ final class FlashBag
 }
 ```
 
-> Note: the promoted-property constructor above is PHP 8 syntax. Under PHP 7.4
-> use a classic constructor body assigning `$this->cookie = $cookie;`.
-
 Remember to `send()` the underlying `Cookie` once per request (after `add()`
 on the writing request, after `consume()` on the reading request). See
 [Testing](Testing) for wiring `FlashBag` to a recording writer in tests.

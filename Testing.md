@@ -226,9 +226,6 @@ $service->login(42);
 self::assertCount(1, $this->written);
 ```
 
-> Note: the promoted-property constructor above is PHP 8 syntax. Under PHP 7.4
-> use a classic constructor body assigning `$this->cookie = $cookie;`.
-
 ## Common pitfalls
 
 - **Passing a plain value to `$source`.** The source value must be the signed
